@@ -1,3 +1,5 @@
+
+***
 JavaScript – это язык программирования, используемый для создания интерактивных веб-приложений. Он позволяет работать с элементами страницы, обрабатывать события, взаимодействовать с сервером и управлять состоянием приложения.
 
 **1. Основы JavaScript**
@@ -19,40 +21,40 @@ const age = 25;
 Логические (&&, ||, !).
 Присваивания (=, +=, -=, *=, /=).
 
-`let a = 5, b = 10;`
-`console.log(a + b);  // 15`
-`console.log(a > b);  // false`
-`console.log(a === 5 && b === 10);  // true`
+`let a = 5, b = 10;
+console.log(a + b);  // 15
+console.log(a > b);  // false
+console.log(a === 5 && b === 10);  // true`
 
 Условия:
 
-`if (age >= 18) {`
-    `console.log("Вам можно голосовать");`
-`} else {`
-    `console.log("Вам нет 18 лет");`
-`}`
+`if (age >= 18) {
+    console.log("Вам можно голосовать");
+} else {
+    console.log("Вам нет 18 лет");
+}`
 
 **2. Работа с массивами и объектами**
 
 Массивы – это структуры данных, содержащие список элементов.
 
-let numbers = [1, 2, 3, 4, 5];
+`let numbers = [1, 2, 3, 4, 5];
 console.log(numbers[0]);  // 1
 numbers.push(6);  // Добавить в конец
-numbers.pop();  // Удалить последний элемент
+numbers.pop();  // Удалить последний элемент`
 
 Методы массивов:
 
 map(), filter(), reduce(), forEach(), slice(), splice().
 Объекты – это коллекции пар "ключ-значение".
 
-let user = {
+`let user = {
     name: "Alice",
     age: 25,
     city: "New York"
 };
 
-console.log(user.name);  // Alice
+console.log(user.name);  // Alice`
 
 **3. Функции в JavaScript**
 
@@ -60,30 +62,30 @@ console.log(user.name);  // Alice
 
 Обычная функция:
 
-function greet(name) {
+`function greet(name) {
     return "Hello, " + name;
 }
 console.log(greet("Bob"));
 Стрелочная функция:
 
 const greet = (name) => `Hello, ${name}`;
-console.log(greet("Alice"));
+console.log(greet("Alice"));`
 
 Функции первого класса
 Функции могут передаваться как аргументы или возвращаться как значения.
 
-function operation(a, b, func) {
+`function operation(a, b, func) {
     return func(a, b);
 }
 console.log(operation(2, 3, (x, y) => x + y));  // 5
-
+`
 **4. Обработка событий**
 
 JavaScript позволяет отслеживать действия пользователя (клики, нажатия клавиш).
 
-document.getElementById("btn").addEventListener("click", function() {
+`document.getElementById("btn").addEventListener("click", function() {
     alert("Кнопка нажата!");
-});
+});`
 
 **5. Работа с DOM**
 
@@ -91,13 +93,13 @@ DOM (Document Object Model) – это представление HTML-стра�
 
 Изменение элементов:
 
-document.querySelector("h1").innerText = "Новый заголовок";
-document.querySelector(".box").style.color = "red";
+`document.querySelector("h1").innerText = "Новый заголовок";
+document.querySelector(".box").style.color = "red";`
 Создание новых элементов:
 
-let newElement = document.createElement("p");
+`let newElement = document.createElement("p");
 newElement.textContent = "Привет, мир!";
-document.body.appendChild(newElement);
+document.body.appendChild(newElement);`
 
 **6. Асинхронные операции (AJAX, Fetch, API)**
 
@@ -105,7 +107,7 @@ document.body.appendChild(newElement);
 
 Пример fetch() запроса к API:
 
-fetch("https://jsonplaceholder.typicode.com/todos/1")
+`fetch("https://jsonplaceholder.typicode.com/todos/1")
   .then(response => response.json())
   .then(data => console.log(data))
   .catch(error => console.error("Ошибка:", error));
@@ -120,13 +122,13 @@ async function fetchData() {
         console.log("Ошибка:", error);
     }
 }
-fetchData();
+fetchData();`
 
 **7. Объектно-ориентированное программирование (ООП) в JavaScript**
 
 JavaScript поддерживает прототипное наследование и классы.
 
-class Person {
+`class Person {
     constructor(name, age) {
         this.name = name;
         this.age = age;
@@ -138,32 +140,32 @@ class Person {
 }
 
 let user = new Person("Alice", 25);
-user.greet();
+user.greet();`
 
 **8. Работа с хранилищем (localStorage, sessionStorage)**
 
 localStorage – хранит данные постоянно, пока их не удалят.
 
-localStorage.setItem("username", "Alice");
+`localStorage.setItem("username", "Alice");
 console.log(localStorage.getItem("username"));  // Alice
 sessionStorage – удаляется после закрытия вкладки.
 
-sessionStorage.setItem("sessionData", "Hello!");
+sessionStorage.setItem("sessionData", "Hello!");`
 
 **9. Работа с WebSocket**
 
 WebSocket позволяет устанавливать двустороннюю связь между клиентом и сервером.
 
-const socket = new WebSocket("ws://example.com/socket");
+`const socket = new WebSocket("ws://example.com/socket");`
 
-socket.onopen = function() {
+`socket.onopen = function() {
     console.log("Соединение установлено");
     socket.send("Привет, сервер!");
 };
 
 socket.onmessage = function(event) {
     console.log("Сообщение от сервера: " + event.data);
-};
+};`
 
 **10. Использование фреймворков (React, Vue, Angular)**
 
@@ -171,17 +173,17 @@ socket.onmessage = function(event) {
 
 React (пример компонента):
 
-function App() {
+`function App() {
     return <h1>Привет, React!</h1>;
-}
+}`
 Vue.js (пример компонента):
 
-const app = Vue.createApp({
+`const app = Vue.createApp({
     data() {
         return { message: "Привет, Vue!" };
     }
 });
-app.mount("#app");
+app.mount("#app");`
 
 **11. Работа с тестированием (Jest, Cypress)**
 
@@ -189,9 +191,9 @@ app.mount("#app");
 
 Тест с Jest:
 
-test("проверка суммы", () => {
+`test("проверка суммы", () => {
     expect(2 + 2).toBe(4);
-});
+});`
 
 **12. Оптимизация производительности**
 
