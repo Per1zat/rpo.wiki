@@ -19,10 +19,10 @@ const age = 25;
 Логические (&&, ||, !).
 Присваивания (=, +=, -=, *=, /=).
 
-let a = 5, b = 10;
-console.log(a + b);  // 15
-console.log(a > b);  // false
-console.log(a === 5 && b === 10);  // true
+``let a = 5, b = 10;``
+``console.log(a + b);  // 15``
+``console.log(a > b);  // false``
+``console.log(a === 5 && b === 10);  // true``
 
 Условия:
 
