@@ -9,7 +9,6 @@ JavaScript поддерживает динамическую типизацию,
 
 let name = "Alice";  
 const age = 25;  
-
 Операторы:
 •	Арифметические (+, -, *, /, %, **).
 •	Сравнения (==, ===, !=, !==, >, <, >=, <=).
@@ -20,7 +19,6 @@ let a = 5, b = 10;
 console.log(a + b);  // 15
 console.log(a > b);  // false
 console.log(a === 5 && b === 10);  // true
-
 Условия:
 
 if (age >= 18) {
@@ -28,7 +26,7 @@ if (age >= 18) {
 } else {
     console.log("Вам нет 18 лет");
 }
-
+ 
 2. Работа с массивами и объектами
 Массивы – это структуры данных, содержащие список элементов.
 
@@ -36,7 +34,6 @@ let numbers = [1, 2, 3, 4, 5];
 console.log(numbers[0]);  // 1
 numbers.push(6);  // Добавить в конец
 numbers.pop();  // Удалить последний элемент
-
 Методы массивов:
 •	map(), filter(), reduce(), forEach(), slice(), splice().
 Объекты – это коллекции пар "ключ-значение".
@@ -48,7 +45,7 @@ let user = {
 };
 
 console.log(user.name);  // Alice
-
+ 
 3. Функции в JavaScript
 Функции позволяют переиспользовать код.
 Обычная функция:
@@ -57,12 +54,10 @@ function greet(name) {
     return "Hello, " + name;
 }
 console.log(greet("Bob"));
-
 Стрелочная функция:
 
 const greet = (name) => `Hello, ${name}`;
 console.log(greet("Alice"));
-
 Функции первого класса
 Функции могут передаваться как аргументы или возвращаться как значения.
 
@@ -70,7 +65,6 @@ function operation(a, b, func) {
     return func(a, b);
 }
 console.log(operation(2, 3, (x, y) => x + y));  // 5
-
  
 4. Обработка событий
 JavaScript позволяет отслеживать действия пользователя (клики, нажатия клавиш).
@@ -78,14 +72,13 @@ JavaScript позволяет отслеживать действия польз
 document.getElementById("btn").addEventListener("click", function() {
     alert("Кнопка нажата!");
 });
-
+ 
 5. Работа с DOM
 DOM (Document Object Model) – это представление HTML-страницы в виде дерева объектов.
 Изменение элементов:
 
 document.querySelector("h1").innerText = "Новый заголовок";
 document.querySelector(".box").style.color = "red";
-
 Создание новых элементов:
 
 let newElement = document.createElement("p");
@@ -100,8 +93,6 @@ fetch("https://jsonplaceholder.typicode.com/todos/1")
   .then(response => response.json())
   .then(data => console.log(data))
   .catch(error => console.error("Ошибка:", error));
-
-
 async/await – удобный способ работы с асинхронными операциями.
 
 async function fetchData() {
@@ -131,14 +122,12 @@ class Person {
 
 let user = new Person("Alice", 25);
 user.greet();
-
-
+ 
 8. Работа с хранилищем (localStorage, sessionStorage)
 localStorage – хранит данные постоянно, пока их не удалят.
 
 localStorage.setItem("username", "Alice");
 console.log(localStorage.getItem("username"));  // Alice
-
 sessionStorage – удаляется после закрытия вкладки.
 
 sessionStorage.setItem("sessionData", "Hello!");
@@ -164,9 +153,9 @@ React (пример компонента):
 function App() {
     return <h1>Привет, React!</h1>;
 }
-
 Vue.js (пример компонента):
-
+js
+КопироватьРедактировать
 const app = Vue.createApp({
     data() {
         return { message: "Привет, Vue!" };
