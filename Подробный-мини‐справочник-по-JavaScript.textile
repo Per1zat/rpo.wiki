@@ -153,9 +153,9 @@ React (пример компонента):
 function App() {
     return <h1>Привет, React!</h1>;
 }
+
 Vue.js (пример компонента):
-js
-КопироватьРедактировать
+
 const app = Vue.createApp({
     data() {
         return { message: "Привет, Vue!" };
