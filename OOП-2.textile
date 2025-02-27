@@ -1,0 +1,97 @@
+1️⃣ Класс Company и сотрудники (Employee, Manager)
+Создай класс Company, который содержит:
+
+Свойства: name (название компании), employees (массив сотрудников).
+Методы:
+hireEmployee(employee) – добавляет сотрудника.
+fireEmployee(name) – удаляет сотрудника.
+getTotalSalary() – возвращает суммарную зарплату всех сотрудников.
+Создай классы Employee и Manager, которые содержат:
+
+Employee: name, salary.
+Manager: наследует Employee, добавляет bonus, переопределяет getSalary(), добавляя бонус к зарплате.
+✅ Дополнительно: Реализуй хранение сотрудников в localStorage.
+
+
+2️⃣ Класс ECommerce (Товары, Корзина, Заказы)
+Создай классы:
+
+Product: name, price, category.
+Cart: массив products, методы addProduct(), removeProduct(), getTotalPrice().
+Order: массив items, status (pending, shipped, delivered), метод checkout().
+ECommercePlatform: управляет заказами и товарами.
+✅ Дополнительно: Реализуй поиск товаров по категории и хранение заказов в localStorage.
+
+
+3️⃣ Пользовательская система (User, Admin, PremiumUser)
+Создай классы:
+
+User: name, email, метод getPermissions().
+Admin (наследует User): добавляет метод deleteUser(user).
+PremiumUser (наследует User): добавляет метод getDiscount(), который возвращает скидку 10%.
+✅ Дополнительно: Храни пользователей в localStorage.
+
+
+4️⃣ Система подписок (Subscription, Basic, Premium, Enterprise)
+Создай класс Subscription, который содержит:
+
+user (пользователь),
+price,
+метод getDetails().
+Создай классы Basic, Premium, Enterprise, которые наследуются от Subscription, но добавляют разные привилегии.
+
+✅ Дополнительно: Реализуй автоматическое продление подписки.
+
+
+5️⃣ Онлайн-школа (Course, Student, Teacher)
+Создай классы:
+
+Course: title, teacher, students (массив).
+Student: name, courses (список курсов).
+Teacher: name, courses (список курсов).
+✅ Дополнительно: Добавь возможность записывать студентов на курсы и проверять, преподаёт ли учитель курс.
+
+
+6️⃣ Библиотека с учётом возвратов (Library, Book, Member)
+Создай классы:
+
+Book: title, author, isAvailable (доступность).
+Library: books (список книг), методы addBook(), borrowBook(title), returnBook(title).
+Member: name, метод borrowBook(library, title), который вызывает library.borrowBook(title).
+✅ Дополнительно: Добавь отслеживание, какие книги заняты.
+
+
+7️⃣ Система билетов (Ticket, Event, TicketSystem)
+Создай классы:
+
+Event: name, date, availableTickets.
+Ticket: event, price, isVIP.
+TicketSystem: управляет покупкой билетов, списком событий.
+✅ Дополнительно: Ограничь количество билетов на событие.
+
+
+8️⃣ Управление проектами (Project, Task, User)
+Создай классы:
+
+Project: name, tasks (массив).
+Task: title, status (todo, inProgress, done).
+User: name, assignedTasks (массив).
+✅ Дополнительно: Реализуй метод changeStatus(task, status) для обновления статуса задачи.
+
+
+9️⃣ Автопарк (Vehicle, Car, Truck, Motorcycle)
+Создай классы:
+
+Vehicle: brand, model, year, mileage.
+Car и Truck: добавляют fuelEfficiency (расход топлива).
+Motorcycle: добавляет hasSidecar.
+✅ Дополнительно: Реализуй метод calculateFuelCost(distance, fuelPrice).
+
+
+🔟 CRM-система (Client, Order, CRM)
+Создай классы:
+
+Client: name, email, orders (массив).
+Order: client, items, status.
+CRM: управляет клиентами и заказами.
+✅ Дополнительно: Реализуй поиск клиента по email.
